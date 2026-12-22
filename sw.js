@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it works offline.
 // After changing any app file, run `npm test`: it prints the new VERSION to put here.
-const VERSION = '5df5a2248bf8';
+const VERSION = '588bdf4f8209';
 const PREFIX = 'sheets-app-';
 const CACHE = PREFIX + VERSION;
 const FILES = [
