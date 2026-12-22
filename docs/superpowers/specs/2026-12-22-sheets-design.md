@@ -1,6 +1,6 @@
 # Sheets: design
 
-Status: approved, except the fill-in layout (one page or one step per screen), which is being decided from mockups. "(call)" marks a choice made by the builder, not requested by the owner.
+Status: approved. "(call)" marks a choice made by the builder, not requested by the owner.
 
 ## Intent
 
@@ -36,10 +36,16 @@ them, so past sheets can be reviewed and talked about in therapy.
 ## Screens
 
 - **Home:** unfinished drafts (if any), the list of sheets, a link to History.
-- **Fill in:** layout to be decided: all on one page, or one step per screen. Saves as you type either way.
+- **Fill in:** the whole sheet on one scrolling page, ending in a Finish button. Saves as you type.
+  Text boxes start small, grow with the text and cannot be resized by hand.
 - **History:** finished sheets, newest first. Filter to starred. (call)
 - **Entry:** clean reading view with star, edit and delete (delete confirms). (call)
 - **Settings:** export a backup, restore a backup, date of last export. (call)
+
+## Look
+
+Follows the approved one-page mockup: white page, gray filled text boxes, blue
+only for the chosen verdict, one near-black main button, no decoration.
 
 ## First sheet: Courtroom Trial
 
@@ -47,15 +53,15 @@ Prompts are written in our own words.
 
 1. Accusation: the harsh thought (text)
 2. Prosecution: evidence for it (text)
-3. Defense: evidence against it (text); the prosecution answer stays visible (call)
+3. Defense: evidence against it (text)
 4. Verdict: guilty (completely true) or not guilty (not completely true)
 5. Fairer view: a more balanced way to see it (text)
 
-Any step can be left blank. (call)
+Any part can be left blank, but not all of them. (call)
 
 ## How it works
 
-- Each sheet is one file listing its title, steps, prompts and field types.
+- Each sheet is one file listing its title, parts, prompts and field types.
 - Entries are stored in IndexedDB. The app asks the browser for persistent storage.
 - Each entry keeps a copy of the questions it answered, so later changes to a
   sheet do not alter old entries.
