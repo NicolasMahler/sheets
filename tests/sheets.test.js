@@ -20,3 +20,11 @@ test('Courtroom Trial has its five parts in order', () => {
   assert.deepEqual(trial.fields.map((f) => f.id),
     ['accusation', 'prosecution', 'defense', 'verdict', 'fairer-view']);
 });
+
+test('ABC Sheet has its nine parts in order', () => {
+  const abc = sheets.find((s) => s.id === 'abc');
+  assert.deepEqual(abc.fields.map((f) => f.label), [
+    'Situation', 'Belief', 'Consequence', 'Natural emotions', 'Enhanced emotions',
+    'Evidence against', 'Missing information', 'All-or-nothing words', 'Possible or certain',
+  ]);
+});
